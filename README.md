@@ -1,4 +1,4 @@
-# 工作台 · dsh-astra-workbench
+# 繁星工作台 · dsh-astra-workbench
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的整页个人工作台：把会话与工作区概览、快捷操作、番茄钟、便签、每日一言、快捷提示词，以及可选的主题皮肤、账户余额和系统状态集中在一个面板里。
 
